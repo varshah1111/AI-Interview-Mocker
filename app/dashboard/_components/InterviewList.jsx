@@ -4,7 +4,7 @@ import {useUser} from '@clerk/nextjs'
 import { db } from '/utils/db'
 import {desc,eq} from 'drizzle-orm'
 import { MockInterview } from '/utils/schema'
-import InterviewItemCard from './interviewItemCard'
+import InterviewItemCard from './InterviewItemCard'
 const InterviewList = () => {
     const { user } = useUser();
     const [interviewList, setInterviewList] = useState([]);
